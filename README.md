@@ -1,2 +1,5 @@
-# bhargav-ac
-Digital visiting card — Bhargav AC [cb:44fef556-8b44-43b5-a615-97ef818428bf]
+# Bhargav AC — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/bhargav-ac/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
