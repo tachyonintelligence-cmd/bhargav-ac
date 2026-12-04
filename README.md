@@ -1,5 +1,5 @@
 # Bhargav AC — Digital Visiting Card
 
-Live site: https://tachyonintelligence-cmd.github.io/bhargav-ac/
+Live site: https://bhargav.tachyonintelligence.info/
 
 Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
